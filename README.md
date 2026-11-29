@@ -11,6 +11,7 @@ The aim is to develop an end-to-end machine learning workflow, from data preproc
 ## Team
 
 | Name | Role |
+|---|---|
 |Jamie Moore-Arthur|Team Leader|
 | Samuel Marriage | Team member |
 | Mariam Ajala | Team member |
@@ -40,7 +41,7 @@ The aim is to develop an end-to-end machine learning workflow, from data preproc
 
 This project provides practical experience in applying machine learning to a scientific research problem, developing both technical and analytical skills.
 
-Through this project, I am developing my understanding of:
+Through this project, we am developing my understanding of:
 
 - **Exploratory Data Analysis (EDA):** Investigating datasets, identifying trends, understanding feature distributions, and recognising potential relationships.
 - **Data Preprocessing:** Handling real-world scientific data and preparing features for predictive modelling.
