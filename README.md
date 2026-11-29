@@ -8,6 +8,15 @@ Using a curated dataset of **2,000 compounds selected from a larger collection o
 
 The aim is to develop an end-to-end machine learning workflow, from data preprocessing and exploratory analysis to model development, evaluation, and interpretation.
 
+## Team
+
+| Name | Role |
+|Jamie Moore-Arthur|Team Leader|
+| Samuel Marriage | Team member |
+| Mariam Ajala | Team member |
+| Michael Bolarinwa | Team member |
+| Tomachi Egereonu | Team member |
+
 ## Objectives
 
 - **Explore Chemical Data:** Analyse chemical datasets to understand distributions, relationships, and patterns within oxide compounds.
