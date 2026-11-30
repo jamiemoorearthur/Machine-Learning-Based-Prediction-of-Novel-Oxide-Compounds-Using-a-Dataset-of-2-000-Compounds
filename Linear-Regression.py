@@ -16,7 +16,7 @@ from sklearn.preprocessing import PolynomialFeatures, StandardScaler
 
 # Step 1: Load the provided training CSV relative to this script, so the
 # script works regardless of the shell's current directory.
-DATA_FILE = Path(__file__).resolve().parent / "features_training_reduced_gB.csv"
+DATA_FILE = Path(__file__).resolve().parent / "randomised_features_1401_reduced.csv"
 data = pd.read_csv(DATA_FILE)
 
 # Step 2: Predict band_gap from numeric descriptors only. material_id and
