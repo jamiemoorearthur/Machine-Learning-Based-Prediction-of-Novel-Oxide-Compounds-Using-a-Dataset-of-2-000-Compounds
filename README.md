@@ -33,9 +33,9 @@ The aim is to develop an end-to-end machine learning workflow, from data preproc
 | Python | Core programming and model development |
 | Pandas | Data manipulation and preprocessing |
 | NumPy | Numerical computing and array operations |
-| Scikit-learn | Machine learning, model training and evaluation |
+| Scikit-learn | Machine learning, model trainingand evaluation |
 | Matplotlib | Data visualisation |
-| Seaborn | Statistical analysis and visualisation |
+| Tensor-flow | Neural networks training|
 
 ## Key Learning Outcomes
 
@@ -90,4 +90,4 @@ The broader goal is to demonstrate how machine learning can be applied to scient
 
 Beyond developing predictive models, this project is an opportunity to build practical experience in the complete data science workflow, strengthen my Python and machine learning skills, and understand the challenges of applying AI to real-world scientific problems.
 
-**Project Status:** In Development
+**Project Status:** Currently on Neural networks training and Hybrid systems stage
