@@ -10,13 +10,13 @@ The aim is to develop an end-to-end machine learning workflow, from data preproc
 
 ## Team
 
-| Name | Role |
-|---|---|
-|Jamie Moore-Arthur|Team Leader|
-| Samuel Marriage | Team member |
-| Mariam Ajala | Team member |
-| Michael Bolarinwa | Team member |
-| Tomachi Egereonu | Team member |
+| Name |
+|---|
+|Jamie Moore-Arthur|
+| Samuel Marriage |
+| Mariam Ajala |
+| Michael Bolarinwa |
+| Tomachi Egereonu |
 
 ## Objectives
 
