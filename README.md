@@ -18,6 +18,13 @@ The aim is to develop an end-to-end machine learning workflow, from data preproc
 | Michael Bolarinwa | Team member task 2 and task 3 |
 | Tomachi Egereonu | Team member task 3 & Report write-up |
 | Mark| Team member Report write up
+| Name |
+|---|
+|Jamie Moore-Arthur|
+| Samuel Marriage |
+| Mariam Ajala |
+| Michael Bolarinwa |
+| Tomachi Egereonu |
 
 ## Objectives
 
